@@ -1,0 +1,12 @@
+{
+  "domain": "mqtt_remote",
+  "name": "MQTT Remote",
+  "codeowners": [
+    "@afxok"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/afxok/mqtt-remote",
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/afxok/mqtt-remote/issues",
+  "version": "0.1.0"
+}
